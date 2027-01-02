@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pestopost": { "type": "http", "url": "https://pestopost.com/mcp" }
+  }
+}

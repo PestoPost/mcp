@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pestopost/social-media-scheduler",
+  "description": "Draft and schedule social posts from your assistant, then approve the whole batch on one page.",
+  "title": "Pestopost",
+  "version": "1.0.0",
+  "websiteUrl": "https://pestopost.com/social-media-mcp",
+  "icons": [
+    {
+      "src": "https://pestopost.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pestopost.com/mcp"
+    }
+  ]
+}

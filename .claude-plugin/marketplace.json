@@ -1,0 +1,18 @@
+{
+  "name": "pestopost",
+  "owner": {
+    "name": "Pestopost",
+    "email": "support@pestopost.com"
+  },
+  "metadata": {
+    "description": "Plan and schedule social media posts from Claude Code, with your approval."
+  },
+  "plugins": [
+    {
+      "name": "pestopost",
+      "source": "./",
+      "description": "Plan, write, check and schedule social media posts with Pestopost. You approve what goes out on one page.",
+      "category": "productivity"
+    }
+  ]
+}

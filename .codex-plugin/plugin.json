@@ -1,0 +1,44 @@
+{
+  "name": "pestopost",
+  "version": "1.1.0",
+  "description": "Plan, write, check and schedule social media posts with Pestopost. You approve what goes out on one page.",
+  "author": {
+    "name": "Pestopost",
+    "email": "support@pestopost.com",
+    "url": "https://pestopost.com"
+  },
+  "homepage": "https://pestopost.com/social-media-mcp",
+  "repository": "https://github.com/PestoPost/mcp",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "scheduling",
+    "content-calendar",
+    "marketing",
+    "approval",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Pestopost",
+    "shortDescription": "Plan and schedule social media posts",
+    "longDescription": "Pestopost is a social media scheduler. Ask for a post or a whole week: your assistant reads your brand voice, writes a version for each network, checks it and puts it on your calendar. You approve it in Pestopost.",
+    "developerName": "Pestopost",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://pestopost.com",
+    "privacyPolicyURL": "https://pestopost.com/privacy",
+    "termsOfServiceURL": "https://pestopost.com/terms",
+    "defaultPrompt": [
+      "What needs me today?",
+      "Plan three posts for next week in my brand voice and send them to me for approval",
+      "Show me what went live this week, with the links"
+    ],
+    "composerIcon": "./icon.png",
+    "logo": "./icon.png"
+  }
+}

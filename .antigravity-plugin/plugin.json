@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pestopost",
+  "displayName": "Pestopost",
+  "version": "1.1.0",
+  "description": "Plan, write, check and schedule social media posts with Pestopost. You approve what goes out on one page.",
+  "author": {
+    "name": "Pestopost",
+    "email": "support@pestopost.com",
+    "url": "https://pestopost.com"
+  },
+  "homepage": "https://pestopost.com/social-media-mcp",
+  "repository": "https://github.com/PestoPost/mcp",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "scheduling",
+    "content-calendar",
+    "marketing",
+    "approval",
+    "mcp"
+  ],
+  "logo": "icon.png",
+  "suggestedPrompts": [
+    "What needs me today?",
+    "Plan three posts for next week in my brand voice and send them to me for approval",
+    "Show me what went live this week, with the links"
+  ]
+}
