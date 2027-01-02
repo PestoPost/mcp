@@ -1,107 +1,16 @@
-# Pestopost MCP server
+# Pestopost
 
-Plan, write, check and schedule social media posts from the AI app you already use. Your assistant prepares the posts, and you approve them on one page.
+Plan, write, check and schedule social media posts from Claude. Claude prepares the posts, and you approve them on one page.
 
-- **Address:** `https://pestopost.com/mcp`
-- **Type:** remote server, streamable HTTP
-- **Sign-in:** OAuth in your browser. There is no key to copy.
+- **Service:** [pestopost.com](https://pestopost.com), by Digital Socket, LLC
+- **Connection:** one remote server at https://pestopost.com/mcp
+- **Sign-in:** in your browser, with your Pestopost account
 - **Tools:** 35
 - **Price:** part of every plan, including Free
-- **Registry name:** `com.pestopost/social-media-scheduler`
 
 [Website](https://pestopost.com/social-media-mcp) · [Documentation](https://pestopost.com/docs/mcp) · [Privacy](https://pestopost.com/privacy)
 
-Pestopost is a hosted service, so there is nothing to install or run yourself. This repository holds its description and setup steps, not the source code of the app.
-
-## Connect
-
-You need a [Pestopost](https://pestopost.com) account. Add the server, sign in when your app opens the browser, and press Allow.
-
-### Claude
-
-Open [Pestopost in Claude's directory](https://claude.ai/directory/pestopost) and press Connect, or add a custom connector with the address above.
-
-### Claude Code
-
-Install the plugin, which brings the connection and six ready ways to work with Pestopost:
-
-```sh
-/plugin install pestopost --marketplace PestoPost/mcp
-```
-
-Or add only the server from your terminal:
-
-```sh
-claude mcp add --scope user --transport http pestopost https://pestopost.com/mcp
-```
-
-Then open `/mcp` in Claude Code, choose Pestopost and sign in.
-
-### Codex
-
-```sh
-codex mcp add pestopost --url https://pestopost.com/mcp
-```
-
-### Gemini CLI
-
-```sh
-gemini extensions install https://github.com/PestoPost/mcp
-```
-
-Or add only the server with `gemini mcp add --scope user --transport http pestopost https://pestopost.com/mcp`. Then start Gemini CLI and sign in with `/mcp auth pestopost`.
-
-### Cursor
-
-Add this to `~/.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "pestopost": {
-      "url": "https://pestopost.com/mcp"
-    }
-  }
-}
-```
-
-### VS Code
-
-Add this to `.vscode/mcp.json`:
-
-```json
-{
-  "servers": {
-    "pestopost": {
-      "type": "http",
-      "url": "https://pestopost.com/mcp"
-    }
-  }
-}
-```
-
-### Hermes Agent
-
-```sh
-hermes plugins install PestoPost/mcp --no-enable
-hermes plugins enable pestopost
-```
-
-Start a new session and sign in when your browser opens.
-
-### Kimi Code
-
-```sh
-/plugins install https://github.com/PestoPost/mcp
-```
-
-### Rakazo
-
-Open Integrations, choose **+**, then **From GitHub**, and paste `https://github.com/PestoPost/mcp`.
-
-### Other apps
-
-Add a remote (HTTP) server with the address `https://pestopost.com/mcp`.
+You need a Pestopost account. The first time Claude uses Pestopost, your browser opens so that you can sign in and press Allow.
 
 ## Try it
 
@@ -110,6 +19,17 @@ Add a remote (HTTP) server with the address `https://pestopost.com/mcp`.
 > Show me what went live this week, with the links.
 
 > Move Thursday's post to Friday morning.
+
+## Six ready ways to work
+
+| Skill | What it does |
+| --- | --- |
+| Schedule posts | Drafts, adapts and schedules posts |
+| Plan a week | Goes from empty days to finished posts |
+| Repurpose content | Turns an article or notes into posts for each network |
+| Answer comments | Prepares answers for you to read and send |
+| Review results | Says what worked and what to try next |
+| Set the brand voice | Learns how you write and suggests it as your voice |
 
 ## You stay in control
 
@@ -123,20 +43,11 @@ Each connected account has a mode that only you can change:
 
 No tool can approve a post, send an answer to a comment, read private messages, connect an account or change a mode. You do that in Pestopost yourself.
 
-## Before you install
+## Good to know
 
-- This repository holds settings and six skills, which are plain text. It runs no code on your computer and sends no usage data.
-- Every tool call goes to `pestopost.com` and acts on your Pestopost account. The server decides which tools exist, so a version of this repository does not pin them.
+- The plugin is plain text. It runs no code on your computer and sends no usage data.
+- Every tool call goes to Pestopost and acts on your Pestopost account. Pestopost decides which tools exist, so a version of this plugin does not fix the list.
 - Posts go out publicly on the accounts you connected, following the mode you chose for each one.
-- You sign in with OAuth in your browser. No key or password is kept in these files.
-
-## What is in this plugin
-
-| File | What it holds |
-| --- | --- |
-| `.claude-plugin` | The plugin's name, description and links |
-| `.mcp.json` | The address of the Pestopost server |
-| `skills` | Six ready ways to work with Pestopost |
 
 ## Tools
 
@@ -200,8 +111,8 @@ Every field of every tool is in the [documentation](https://pestopost.com/docs/m
 
 ## Help
 
-Write to [support@pestopost.com](mailto:support@pestopost.com). For a security problem, write to [security@pestopost.com](mailto:security@pestopost.com).
+Write to support@pestopost.com. For a security problem, write to security@pestopost.com.
 
 ## License
 
-The files in this repository are under the [MIT License](LICENSE). The Pestopost name and logo belong to Digital Socket, LLC and are not covered by it. The Pestopost service has its own [terms](https://pestopost.com/terms).
+The files of this plugin are under the MIT License. The Pestopost name and logo belong to Digital Socket, LLC and are not covered by it. The Pestopost service has its own [terms](https://pestopost.com/terms).
