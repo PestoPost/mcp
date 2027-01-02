@@ -1,4 +1,4 @@
-<img src="logo.png" alt="Pestopost" width="96">
+<img src="icon.png" alt="Pestopost" width="96">
 
 # Pestopost MCP server
 
