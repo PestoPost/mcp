@@ -18,5 +18,10 @@
     "marketing",
     "approval",
     "mcp"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://pestopost.com/docs/mcp",
+  "supportUrl": "https://github.com/PestoPost/mcp#help",
+  "privacyPolicyUrl": "https://pestopost.com/privacy",
+  "termsOfServiceUrl": "https://pestopost.com/terms"
 }
