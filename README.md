@@ -1,8 +1,4 @@
-<img src="icon.png" alt="Pestopost" width="96">
-
 # Pestopost MCP server
-
-[![Pestopost MCP connector](https://glama.ai/mcp/connectors/com.pestopost/social-media-scheduler/badges/score.svg)](https://glama.ai/mcp/connectors/com.pestopost/social-media-scheduler)
 
 Plan, write, check and schedule social media posts from the AI app you already use. Your assistant prepares the posts, and you approve them on one page.
 
@@ -134,19 +130,13 @@ No tool can approve a post, send an answer to a comment, read private messages, 
 - Posts go out publicly on the accounts you connected, following the mode you chose for each one.
 - You sign in with OAuth in your browser. No key or password is kept in these files.
 
-## What is in this repository
+## What is in this plugin
 
-| File | Who reads it |
+| File | What it holds |
 | --- | --- |
-| `plugin.json`, `mcp.json` | Hermes Agent, Rakazo and other apps that follow [Agent Plugins](https://agent-plugins.org) |
-| `.claude-plugin`, `.mcp.json` | Claude Code and Claude |
-| `.cursor-plugin` | Cursor and Grok |
-| `.codex-plugin` | Codex |
-| `.antigravity-plugin`, `mcp_config.json` | Google Antigravity |
-| `gemini-extension.json` | Gemini CLI |
-| `kimi.plugin.json` | Kimi |
-| `server.json` | The official MCP Registry |
-| `skills` | Apps that read skills: six ready ways to work with Pestopost |
+| `.claude-plugin` | The plugin's name, description and links |
+| `.mcp.json` | The address of the Pestopost server |
+| `skills` | Six ready ways to work with Pestopost |
 
 ## Tools
 
