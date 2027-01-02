@@ -27,7 +27,7 @@ Open [Pestopost in Claude's directory](https://claude.ai/directory/pestopost) an
 
 ### Claude Code
 
-Install the plugin, which brings the connection and a ready way to plan posts:
+Install the plugin, which brings the connection and six ready ways to work with Pestopost:
 
 ```sh
 /plugin install pestopost --marketplace PestoPost/mcp
@@ -129,7 +129,7 @@ No tool can approve a post, send an answer to a comment, read private messages, 
 
 ## Before you install
 
-- This repository holds settings and one skill. It runs no code on your computer and sends no usage data.
+- This repository holds settings and six skills, which are plain text. It runs no code on your computer and sends no usage data.
 - Every tool call goes to `pestopost.com` and acts on your Pestopost account. The server decides which tools exist, so a version of this repository does not pin them.
 - Posts go out publicly on the accounts you connected, following the mode you chose for each one.
 - You sign in with OAuth in your browser. No key or password is kept in these files.
@@ -146,7 +146,7 @@ No tool can approve a post, send an answer to a comment, read private messages, 
 | `gemini-extension.json` | Gemini CLI |
 | `kimi.plugin.json` | Kimi |
 | `server.json` | The official MCP Registry |
-| `skills/schedule-posts` | All of them: a ready way to plan posts |
+| `skills` | Apps that read skills: six ready ways to work with Pestopost |
 
 ## Tools
 
